@@ -3,7 +3,7 @@
  "package": "flipt",
  "version": "1.0.0",
  "title": "مكتبة flipt للغة APL",
- "description": "مكتبة flipt للغة APL. كلمات عربية للغة APL تلف حزمة flipt.",
+ "description": "إدارة أعلام الميزات عبر Flipt بأسماء عربية: عميل غير متزامن وجلب الأعلام.",
  "entry": "flipt_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
